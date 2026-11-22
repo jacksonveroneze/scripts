@@ -90,5 +90,6 @@ sudo -u $USER bash -c "ssh-keygen -f /home/$USER/.ssh/id_rsa -N ''"
 
 git config --global user.email "jacksonvze@gmail.com"
 git config --global user.name "Jackson Veroneze"
+git config --global pager.branch false
 
 export GTK_IM_MODULE="ibus"
